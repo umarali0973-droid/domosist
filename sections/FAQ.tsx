@@ -7,12 +7,12 @@ import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 
 const FAQS = [
     {
-        question: "Can I install Lumina myself?",
+        question: "Can I install Domosist myself?",
         answer: "Yes. Most setups take under 15 minutes with our guided app — no electrician required for standard installs.",
     },
     {
         question: "Does it support Matter?",
-        answer: "Lumina is Matter-certified, so it works seamlessly with the growing ecosystem of Matter-compatible devices.",
+        answer: "Domosist is Matter-certified, so it works seamlessly with the growing ecosystem of Matter-compatible devices.",
     },
     {
         question: "Can I connect Alexa?",
@@ -20,7 +20,7 @@ const FAQS = [
     },
     {
         question: "Can I use Google Home?",
-        answer: "Yes, Lumina integrates natively with Google Home so you can manage everything from a single app if you prefer.",
+        answer: "Yes, Domosist integrates natively with Google Home so you can manage everything from a single app if you prefer.",
     },
     {
         question: "Offline support?",
@@ -28,7 +28,7 @@ const FAQS = [
     },
     {
         question: "Warranty?",
-        answer: "Every Lumina device ships with a 2-year limited warranty covering hardware defects, plus free firmware updates for life.",
+        answer: "Every Domosist device ships with a 2-year limited warranty covering hardware defects, plus free firmware updates for life.",
     },
 ];
 
