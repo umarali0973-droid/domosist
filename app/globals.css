@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --color-background: #050816;
+  --color-card: #0F172A;
+  --color-accent: #5EEAD4;
+  --color-secondary: #6366F1;
+  --color-text: #F8FAFC;
+}
+
+@theme {
+  --color-background: #050816;
+  --color-card: #0F172A;
+  --color-accent: #5EEAD4;
+  --color-secondary: #6366F1;
+  --color-text: #F8FAFC;
+
+  --font-heading: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  
+  /* Add the ticker animation */
+  --animate-ticker: ticker 60s linear infinite;
+  @keyframes ticker {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-25%);
+    }
+  }
+}
+
+body {
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Add reduced motion preference support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
